@@ -173,7 +173,7 @@ cpu_usage=$(top -bn1 | grep "Cpu(s)" | awk '{print $2}' | cut -d'%' -f1 2>/dev/n
 # KERNEL TERBARU
 kernelku=$(uname -r)
 
-Name=$"fahrialimudin"
+Name=$"debbyzeus"
 Exp=$"Lifetime"
 # GETTING DOMAIN NAME
 Domen="$(cat /etc/xray/domain)"
@@ -232,7 +232,7 @@ echo -e "\e[1;32m Vless gRPC          \e[0m: 443"
 echo -e "\e[1;32m Trojan gRPC         \e[0m: 443"
 echo -e "\e[1;32m Shadowsocks gRPC    \e[0m: 443"
 echo -e "\e[1;33m -------------------------------------------------\e[0m"
-echo -e "\e[1;34m                     t.me/fahrialimudin           \e[0m"
+echo -e "\e[1;34m                     t.me/premiumnaijabot           \e[0m"
 echo -e "\e[1;33m -------------------------------------------------\e[0m"
 echo ""
 read -n 1 -s -r -p "Press any key to back on menu"
